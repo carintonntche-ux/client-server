@@ -1,0 +1,126 @@
+/* 
+    recipe.css - Stylesheet for Grandma's Lemon Meringue Pie
+*/
+body {
+    background-image: url('silverware.jpg');
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-color: white;
+    color: #404040;
+    font-family: Georgia, Garamond, serif;
+    font-size: 11pt;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main content area to make text readable over background */
+main {
+    max-width: 1024px;
+    margin: 0 auto;
+    background-color: transparent;
+}
+
+/* Heading styles */
+h1, h2 {
+    color: #A4A400;
+    background-color: #F0F0F0;
+    font-family: 'Lucida Sans Unicode', Helvetica, Arial, sans-serif;
+    text-decoration: underline;
+    letter-spacing: 0.25em; /* Extra Feature #4 */
+}
+
+h1 {
+    text-align: center;
+    font-size: 22pt;
+    font-weight: bold;
+}
+
+h2 {
+    text-align: left;
+    font-size: 18pt;
+    font-weight: normal;
+}
+
+/* Link styles */
+a {
+    color: #A4A400;
+}
+
+/* Pie image styling */
+.pie-image {
+    display: block;
+    margin: 20px 0;
+}
+
+/* Info section styling */
+.info p {
+    margin: 5px 0;
+}
+
+/* List styling - Extra Feature #3: Custom bullet image */
+ul {
+    list-style-image: url('pie_bullet.png');
+}
+
+/* Abbreviation tooltip styling */
+abbr[title] {
+    text-decoration: underline;
+    cursor: help;
+}
+
+/* Strong emphasis for recipe steps */
+strong {
+    font-weight: bold;
+}
+
+/* Comment section styling */
+.comment {
+    background-color: #FFFFA8;
+    font-style: italic;
+    margin: 15px 0;
+    padding: 10px 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.comment p:first-child {
+    margin-top: 0;
+}
+
+.comment p:last-child {
+    margin-bottom: 0;
+}
+
+/* Strikethrough and replacement styling */
+del {
+    text-decoration: line-through;
+}
+
+ins {
+    text-decoration: none;
+}
+
+/* Horizontal rule styling */
+hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #A4A400;
+}
+
+/* Preformatted copyright text */
+.copyright pre {
+    font-family: monospace;
+    font-size: 10pt;
+    text-align: left;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+/* Validator images */
+.validators {
+    margin-top: 20px;
+}
+
+.validators img {
+    border: 0;
+}
